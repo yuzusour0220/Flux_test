@@ -1,0 +1,6 @@
+container
+__pycache__
+*.sif
+.env
+output/*
+images
